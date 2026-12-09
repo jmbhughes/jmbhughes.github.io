@@ -20,6 +20,6 @@ I am certified in:
 
 I spend most of my spare time journaling, reading, meditating, and enjoying nature.
 
-I also have an interest in developing open source software. Check out [barnsley](https://jmbhughes.com/barnsley_gui/), my tool for rendering iterated function systems.
+I also have an interest in developing open source software. Check out [barnsley](https://jmbhughes.com/barnsley_gui/), my tool for rendering iterated function systems. I recently gave it an update.
 
 You can reach me at [marcus@jmbhughes.com](mailto:marcus@jmbhughes.com) or check out my work [on GitHub](https://github.com/jmbhughes). You can also find me on [Google Scholar](https://scholar.google.com/citations?user=YjcQEIkAAAAJ&hl=en).
